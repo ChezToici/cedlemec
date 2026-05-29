@@ -1,0 +1,253 @@
+/* ===================================================== */
+/* FORM GROUPS */
+/* ===================================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-label,
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.form-section {
+    margin-bottom: 28px;
+}
+
+.form-section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+/* ===================================================== */
+/* INPUTS */
+/* ===================================================== */
+
+.input,
+.select,
+.textarea,
+.search-input,
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="url"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    background: rgba(8, 15, 28, 0.94);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.input::placeholder,
+.textarea::placeholder,
+.search-input::placeholder,
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus,
+.search-input:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: rgba(59, 130, 246, 0.48);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+    background: rgba(10, 18, 34, 0.98);
+}
+
+/* ===================================================== */
+/* TEXTAREA */
+/* ===================================================== */
+
+.textarea,
+textarea {
+    min-height: 160px;
+    resize: vertical;
+    line-height: 1.55;
+}
+
+/* ===================================================== */
+/* SELECT */
+/* ===================================================== */
+
+.select,
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image:
+        linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+        linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position:
+        calc(100% - 20px) calc(50% - 2px),
+        calc(100% - 14px) calc(50% - 2px);
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    padding-right: 44px;
+}
+
+/* ===================================================== */
+/* FILE INPUT */
+/* ===================================================== */
+
+.input-file,
+input[type="file"] {
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 14px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: var(--radius-md);
+    background: rgba(8, 15, 28, 0.94);
+    color: var(--muted);
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.input-file:hover,
+input[type="file"]:hover {
+    border-color: rgba(59, 130, 246, 0.32);
+}
+
+.input-file:focus,
+input[type="file"]:focus {
+    border-color: rgba(59, 130, 246, 0.48);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.input-file::file-selector-button,
+input[type="file"]::file-selector-button {
+    border: none;
+    margin-right: 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary) 0%, #2878f0 100%);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.input-file::-webkit-file-upload-button,
+input[type="file"]::-webkit-file-upload-button {
+    border: none;
+    margin-right: 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary) 0%, #2878f0 100%);
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ===================================================== */
+/* SEARCH */
+/* ===================================================== */
+
+.search-box {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+}
+
+.search-input {
+    width: 100%;
+}
+
+/* ===================================================== */
+/* CHECKBOX / SWITCH */
+/* ===================================================== */
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox,
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+}
+
+.switch-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+}
+
+.switch input {
+    display: none;
+}
+
+.switch-slider {
+    position: absolute;
+    inset: 0;
+    background: rgba(148, 163, 184, 0.24);
+    border-radius: 999px;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.switch-slider::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.switch input:checked + .switch-slider {
+    background: var(--primary);
+}
+
+.switch input:checked + .switch-slider::before {
+    transform: translateX(24px);
+}
+
+/* ===================================================== */
+/* DISABLED */
+/* ===================================================== */
+
+.input:disabled,
+.select:disabled,
+.textarea:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}

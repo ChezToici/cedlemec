@@ -1,0 +1,9 @@
+{
+    "failed": 6,
+    "last_provider": "mailgun",
+    "last_error": "Email expéditeur manquant",
+    "updated_at": "2026-05-28 22:26:41",
+    "sent": 101,
+    "sent_today": 101,
+    "sent_hour": 101
+}

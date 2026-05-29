@@ -1,0 +1,290 @@
+[
+    {
+        "created_at": "2026-05-27 07:45:29",
+        "email": "cedlemec5@gmail.com",
+        "status": "failed",
+        "provider": "mailgun",
+        "error": "Forbidden",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 13:41:11",
+        "email": "arel.wooters@gmail.com",
+        "status": "sent",
+        "provider": "mailjet",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 13:47:29",
+        "email": "arel.wooters@gmail.com",
+        "status": "sent",
+        "provider": "mailjet",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:41:35",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailjet",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:43:28",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailjet",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:44:23",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailjet",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:47:35",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:48:55",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 16:50:04",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:26:19",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:32:20",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:35:21",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:36:03",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:36:40",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_715d96f9c4cccb94"
+    },
+    {
+        "created_at": "2026-05-28 17:56:36",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:57:25",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 17:58:12",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 18:00:46",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_4eb1abf05bebf0f7"
+    },
+    {
+        "created_at": "2026-05-28 18:01:18",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_59357e3a270d41b7"
+    },
+    {
+        "created_at": "2026-05-28 18:23:46",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 19:51:18",
+        "email": "arel.wooters@gmail.com",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 19:52:42",
+        "email": "arel.wooters@gmail.com",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 19:55:13",
+        "email": "arel.wooters@gmail.com",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 19:57:12",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_a0584fa9a355bb1f"
+    },
+    {
+        "created_at": "2026-05-28 21:29:26",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:30:05",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:30:29",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:30:40",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:30:51",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_42b77027c6b591e3"
+    },
+    {
+        "created_at": "2026-05-28 21:50:06",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:50:37",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:50:45",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 21:51:01",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_a44c27e78ee5b400"
+    },
+    {
+        "created_at": "2026-05-28 22:06:25",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    },
+    {
+        "created_at": "2026-05-28 22:07:09",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": "pub_a2986cc88bba6587"
+    },
+    {
+        "created_at": "2026-05-28 22:26:41",
+        "email": "contact@adhecimmo.fr",
+        "status": "sent",
+        "provider": "mailgun",
+        "error": "",
+        "publication_id": ""
+    }
+]

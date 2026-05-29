@@ -1,0 +1,85 @@
+{
+    "provider": "mailgun",
+    "reply_mode": "reply_to",
+    "reply_to_email": "contact@adhecimmo.fr",
+    "reply_to_name": "GESTION",
+    "limits": {
+        "per_hour": 0,
+        "per_day": 0,
+        "warmup_mode": "0"
+    },
+    "admin": {
+        "batch_size": 15,
+        "batch_delay": 3,
+        "max_retries": 1,
+        "auto_refresh": 1
+    },
+    "providers": {
+        "brevo": {
+            "sender_email": "",
+            "sender_name": "",
+            "api_key": ""
+        },
+        "mailjet": {
+            "sender_email": "contact@docpost.pro",
+            "sender_name": "contact",
+            "api_key": "49d204165e0485b8a7b7e8e2f46869dc",
+            "api_secret": "b25e21866fca0ebd7cdb802a67e9e8c1"
+        },
+        "aws_ses": {
+            "sender_email": "",
+            "sender_name": "",
+            "access_key": "",
+            "secret_key": "",
+            "region": ""
+        },
+        "smtp": {
+            "sender_email": "cedlemecc@email.national-loto.online",
+            "sender_name": "GESTION LOCATIVE",
+            "host": "mail.cyberpersons.com",
+            "port": "587",
+            "username": "smtp_59052b2822e67124",
+            "password": "-FLEW9GKyXMmO4NQHB94R5GDLGimpjT6",
+            "encryption": "tls"
+        },
+        "mailgun": {
+            "sender_email": "contact@docpost.pro",
+            "sender_name": "Ced",
+            "api_key": "MAILGUN_API_KEY_HERE",
+            "domain": "docpost.pro",
+            "region": "api.eu.mailgun.net"
+        },
+        "sendpulse": {
+            "sender_email": "",
+            "sender_name": "",
+            "user_id": "",
+            "secret": ""
+        },
+        "mailrelay": {
+            "sender_email": "",
+            "sender_name": "",
+            "api_key": "",
+            "api_url": ""
+        },
+        "rapidmail": {
+            "sender_email": "",
+            "sender_name": "",
+            "username": "",
+            "password": ""
+        },
+        "benchmarkmail": {
+            "sender_email": "",
+            "sender_name": "",
+            "api_key": "",
+            "api_url": ""
+        }
+    },
+    "cron": {
+        "enabled": 1,
+        "token": "jjZsRphjW32c9rdyC21hPb62VABI3lty",
+        "expires_at": 1779984613,
+        "auto_trigger_on_publish": 1,
+        "auto_trigger_on_dashboard": 0,
+        "max_runs": 1
+    }
+}

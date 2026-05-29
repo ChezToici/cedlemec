@@ -1,0 +1,98 @@
+/* ===================================================== */
+/* TABLE WRAPPER */
+/* ===================================================== */
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid rgba(148, 163, 184, 0.08);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+/* ===================================================== */
+/* TABLE */
+/* ===================================================== */
+
+.table,
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.table thead th,
+table thead th {
+    text-align: left;
+    padding: 14px 16px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.02);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+    white-space: nowrap;
+}
+
+.table tbody td,
+table tbody td {
+    padding: 15px 16px;
+    color: var(--text-soft);
+    font-size: 14px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.07);
+    vertical-align: middle;
+}
+
+.table tbody tr:last-child td,
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table tbody tr:hover td,
+table tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.015);
+}
+
+/* ===================================================== */
+/* EMPTY STATE IN TABLE */
+/* ===================================================== */
+
+.table .muted,
+table .muted {
+    color: var(--muted) !important;
+}
+
+/* ===================================================== */
+/* CHECKBOX IN TABLE */
+/* ===================================================== */
+
+.table input[type="checkbox"],
+table input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+}
+
+/* ===================================================== */
+/* PAGINATION */
+/* ===================================================== */
+
+.table-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.table-pagination-info {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.table-pagination-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,266 @@
+/* ===================================================== */
+/* <= 1400px */
+/* ===================================================== */
+
+@media (max-width: 1400px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ===================================================== */
+/* <= 1100px */
+/* ===================================================== */
+
+@media (max-width: 1100px) {
+    :root {
+        --sidebar-width: 96px;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .brand-text,
+    .nav-btn span:not(.nav-icon) {
+        display: none;
+    }
+
+    .nav-btn {
+        justify-content: center;
+        padding: 14px 12px;
+    }
+
+    .topbar,
+    .stats-grid,
+    .content-area {
+        max-width: 100%;
+    }
+}
+
+/* ===================================================== */
+/* <= 980px */
+/* ===================================================== */
+
+@media (max-width: 980px) {
+    .users-top-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===================================================== */
+/* <= 900px */
+/* ===================================================== */
+
+@media (max-width: 900px) {
+    .main {
+        padding: 22px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stats-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .action-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .action-group,
+    .form-actions {
+        width: 100%;
+    }
+}
+
+/* ===================================================== */
+/* <= 768px */
+/* ===================================================== */
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .login-screen {
+        padding: 20px;
+    }
+
+    .login-card {
+        padding: 28px;
+    }
+
+    .panel-header,
+    .panel-body,
+    .card {
+        padding: 20px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .action-bar,
+    .action-group,
+    .form-actions,
+    .table-pagination,
+    .table-pagination-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box {
+        max-width: 100%;
+    }
+}
+
+/* ===================================================== */
+/* <= 576px */
+/* ===================================================== */
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .stat-value {
+        font-size: 28px;
+    }
+
+    .table,
+    table {
+        min-width: 640px;
+    }
+
+    .input,
+    .select,
+    .textarea,
+    .search-input,
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    input[type="number"],
+    input[type="url"],
+    input[type="date"],
+    input[type="time"],
+    select,
+    textarea {
+        padding: 12px 14px;
+    }
+
+    .btn {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+}
+@media (max-width: 1280px) {
+    .dashboard-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .quick-actions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1100px) {
+    .dashboard-hero-body,
+    .dashboard-main-grid,
+    .dashboard-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-kpi-grid,
+    .quick-actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-feed-item {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-title {
+        font-size: 26px;
+    }
+}
+@media (max-width: 1280px) {
+    .monitor-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .system-health-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1100px) {
+    .monitor-topbar,
+    .monitor-main-grid,
+    .monitor-charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .monitor-topbar {
+        display: grid;
+        justify-content: stretch;
+    }
+
+    .monitor-topbar-left,
+    .monitor-topbar-right {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .monitor-kpi-grid,
+    .system-health-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .live-event-row {
+        grid-template-columns: 1fr;
+    }
+
+    .provider-card-top,
+    .table-pagination {
+        display: grid;
+        gap: 12px;
+    }
+
+    .search-input {
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .monitor-kpi-grid,
+    .system-health-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 900px) {
+    .logs-filters {
+        grid-template-columns: 1fr;
+    }
+}

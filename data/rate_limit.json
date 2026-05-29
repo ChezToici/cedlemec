@@ -1,0 +1,42 @@
+{
+    "unknown_": {
+        "sent_hour": 0,
+        "sent_today": 0,
+        "blocked_until": 0,
+        "limit_hour": 0,
+        "limit_day": 0,
+        "created_at": "2026-05-24 16:26:06"
+    },
+    "mailjet_": {
+        "sent_hour": 0,
+        "sent_today": 0,
+        "blocked_until": 0,
+        "limit_hour": 0,
+        "limit_day": 0,
+        "created_at": "2026-05-24 17:13:02"
+    },
+    "rapidmail_": {
+        "sent_hour": 0,
+        "sent_today": 0,
+        "blocked_until": 0,
+        "limit_hour": 0,
+        "limit_day": 0,
+        "created_at": "2026-05-24 18:08:39"
+    },
+    "mailrelay_K_D1ZRfuQvFdzipgo4ZxZa_UYLJ4NBkXMTSUNh9N": {
+        "sent_hour": 0,
+        "sent_today": 0,
+        "blocked_until": 0,
+        "limit_hour": 0,
+        "limit_day": 0,
+        "created_at": "2026-05-24 18:58:42"
+    },
+    "mailrelay_n9qxmyAyiv3_JNC1eyRuunzo1Cgx8fMvYaLcyvDp": {
+        "sent_hour": 0,
+        "sent_today": 0,
+        "blocked_until": 0,
+        "limit_hour": 0,
+        "limit_day": 0,
+        "created_at": "2026-05-24 19:35:24"
+    }
+}
